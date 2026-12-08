@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goddy The Frontend Developer</title>
+    <link href="./styles.css" rel="stylesheet">
+    <link rel="preload" as="image" href="./images/goddy34.jpg">
+    <link rel="preload" as="image" href="./images/goddy35.jpg">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">Goddy</a>
+            <nav class="navbar">
+                <div class="navbar-top">
+                    <a href="#">Goddy</a>
+                    <button class="navbar-close-btn" data-nav-toggle>Close</button>
+
+                </div>
+                <ul class="navbar-list">
+                    <li>
+                        <a href="#" class="nav-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">Projects</a>
+
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">Contact</a>
+                    </li>
+                   
+
+                </ul>
+
+                <div class="theme-wrapper"></div>
+                <button id="theme-btn" class="btn theme">Change Theme</button>
+
+            </nav>
+            <button class="nav-open-btn" data-nav-toggler>
+                Toggle navbar</button>
+                <div class="overlay" data-nav-toggler data overlay></div>
+
+        </div>
+
+    </header>
+    <main>
+        <section class="login-section">
+            <form class="login-form" action="#" method="post">
+                <h1>Log In</h1>
+                <p>Hello, Welcome back, Please enter your details to continue.</p>
+
+                <label for="login-name">Full name</label>
+                <input type="text" id="login-name" name="login-name" required>
+
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" name="login-email" required>
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="login-password" required>
+
+                <button type="submit" class="btn">Log In</button>
+            </form>
+        </section>
+    
+</body>
+</html>
